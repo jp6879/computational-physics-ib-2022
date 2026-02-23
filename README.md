@@ -1,4 +1,4 @@
-# Computational Physics Portfolio - 2022
+# Computational Physics - 2022
 
 ![2D Ising Model Simulation - Sample Output](Final/Imagenes/ISING.PNG)
 
