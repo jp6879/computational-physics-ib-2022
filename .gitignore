@@ -1,0 +1,26 @@
+# C++ Executables
+*.exe
+*.o
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+
+# Origin Data
+*.opju
+
+# VSCode config
+.vscode/
+
+# Ignore heavy output data files unless explicitly added
+data.txt
+data2.txt
+*.dat
+*.out
+*.csv
+
+# macOS
+.DS_Store

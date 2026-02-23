@@ -1,0 +1,1 @@
+This folder contains exercises predicting and solving Ordinary Differential Equations (ODE). It includes implementations of numerical integration techniques like the Runge-Kutta 4 (RK4) method in Python.
